@@ -1,0 +1,45 @@
+h1,
+h2,
+h3,
+p {
+  font-family: "Arial", sans-serif;
+}
+
+h1 {
+  font-size: 64px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+a {
+  font-style: italic;
+  text-decoration: dashed;
+  text-decoration-line: underline;
+  text-decoration-color: green;
+  color: blueviolet;
+  font-weight: 700;
+}
+
+.realce {
+  font-style: italic;
+  font-weight: 700;
+  color: aqua;
+}
+
+.caixa-alta {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-style: italic;
+  color: rgb(0, 0, 255);
+}
